@@ -1,5 +1,6 @@
 # Majority-SAT for 3-CNFs with One Unrestricted Clause
 
+[![Lean · threshold reductions](https://github.com/DannyExperiments/majority-3cnf-one-long-clause/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/majority-3cnf-one-long-clause/actions/workflows/lean.yml)
 [![Repository verification](https://github.com/DannyExperiments/majority-3cnf-one-long-clause/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/majority-3cnf-one-long-clause/actions/workflows/verify.yml) [![Replay verification](https://github.com/DannyExperiments/majority-3cnf-one-long-clause/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/majority-3cnf-one-long-clause/actions/workflows/replay.yml) [![PDF build](https://github.com/DannyExperiments/majority-3cnf-one-long-clause/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/majority-3cnf-one-long-clause/actions/workflows/pdf.yml) [![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24569554.svg)](https://doi.org/10.5281/zenodo.24569554)
 
 Testing whether a 3-CNF conjoined with one unrestricted clause satisfies at least half of the uniform assignments is PP-complete under polynomial-time many-one reductions. The proof also establishes PP-completeness for comparing a 2-CNF's satisfaction probability to an input power-of-two threshold. These are Akmal's Open Problems 8 and 9.
@@ -30,3 +31,7 @@ The [recorded exact checks](verification/results/replay.txt) cover the prescribe
 ## Cite
 
 DannyExperiments. *Majority-SAT for 3-CNFs with One Unrestricted Clause*. Version 1.0.0, 27 November 2026. [Version DOI](https://doi.org/10.5281/zenodo.24569554).
+
+## Lean verification
+
+The certificate counts accepting selector extensions for arbitrary finite lists of assignments. If exactly one fresh word is all-zero, inclusive majority is equivalent to the original threshold, including ties. A second lemma checks the integer threshold shift for the joined graph. The paper supplies the formula encoding, graph construction and complexity arguments for Akmal’s Problems 8 and 9. [Lean source and replay](formalization/README.md)
